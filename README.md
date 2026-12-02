@@ -11,3 +11,6 @@ To learn Git and GitHub basics.
 - GitHub repository creation
 - Pushing files to GitHub
 - Updating project files
+
+I learned how to use Git commands,
+create commits, and push files to GitHub.
